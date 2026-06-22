@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ali Digital Solutions — Professional Website Development, AI Chatbot Integration, Data Analytics, and Social Media Marketing for businesses, startups, NGOs, and schools." />
+  <meta name="keywords" content="web development, AI chatbot, data analytics, digital agency, social media marketing" />
+  <title>Ali Digital Solutions | Transform Your Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==============================
+       NAVIGATION
+  ================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="Ali Digital Solutions home">
+        <span class="logo-mark">A</span>
+        <span class="logo-text">Ali <em>Digital</em></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-nav" aria-label="Get a free consultation">Get a Quote</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==============================
+       HERO SECTION
+  ================================ -->
+  <section class="hero" id="home" aria-label="Hero">
+    <canvas id="gridCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <div class="hero-content reveal">
+      <div class="hero-badge">✦ Digital Agency</div>
+      <h1 class="hero-headline">
+        Transform Your Business<br />
+        With <span class="accent">Digital Innovation</span>
+      </h1>
+      <p class="hero-sub">
+        We build high-performance websites, intelligent AI chatbots, data-driven dashboards,
+        and growth-focused social campaigns — everything a modern business needs to thrive online.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Get Started →</a>
+        <a href="#portfolio" class="btn btn-ghost">View Portfolio</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><strong>50+</strong><span>Projects</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>20+</strong><span>Clients</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>95%</strong><span>Satisfaction</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" aria-hidden="true">
+      <div class="mockup-card glass">
+        <div class="mockup-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        </div>
+        <div class="mockup-line w80"></div>
+        <div class="mockup-line w60"></div>
+        <div class="mockup-chart">
+          <div class="bar" style="--h:60%"></div>
+          <div class="bar" style="--h:80%"></div>
+          <div class="bar" style="--h:45%"></div>
+          <div class="bar" style="--h:90%"></div>
+          <div class="bar" style="--h:70%"></div>
+          <div class="bar active" style="--h:100%"></div>
+        </div>
+        <div class="mockup-stat-row">
+          <div class="mockup-chip">↑ 34% Growth</div>
+          <div class="mockup-chip">⬟ 98 Score</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       ABOUT SECTION
+  ================================ -->
+  <section class="section about" id="about" aria-label="About us">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-wrap">
+            <div class="about-img-block glass">
+              <div class="about-icon-big">🚀</div>
+              <p class="about-img-label">Founded 2021</p>
+            </div>
+            <div class="about-badge-float glass">
+              <span>⭐ 95% Retention Rate</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text reveal">
+          <div class="section-eyebrow">Our Story</div>
+          <h2 class="section-title">We Build Digital Experiences That Drive Real Growth</h2>
+          <p class="body-text">
+            Ali Digital Solutions was founded by a team of passionate developers and strategists
+            who believed that great technology should be accessible to every business — not just
+            Fortune 500 companies. We combine technical precision with creative thinking.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">🎯</div>
+              <div>
+                <strong>Our Mission</strong>
+                <p>Empower local businesses and startups with enterprise-grade digital tools at fair prices.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🔭</div>
+              <div>
+                <strong>Our Vision</strong>
+                <p>To be the most trusted digital partner for growing businesses across South Asia.</p>
+              </div>
+            </div>
+          </div>
+
+          <ul class="about-reasons">
+            <li>✓ Transparent pricing — no hidden costs</li>
+            <li>✓ Dedicated project manager for every client</li>
+            <li>✓ Post-launch support included for 3 months</li>
+            <li>✓ Built with performance and SEO in mind</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       SERVICES SECTION
+  ================================ -->
+  <section class="section services" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">What We Do</div>
+        <h2 class="section-title">Services Built for Business Growth</h2>
+        <p class="section-sub">End-to-end digital solutions — from your first webpage to AI-powered automation.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass reveal" tabindex="0">
+          <div class="svc-icon">🌐</div>
+          <h3>Website Development</h3>
+          <p>Custom-coded, lightning-fast websites built for performance, SEO, and conversion. No templates — every pixel is intentional.</p>
+          <ul class="svc-tags">
+            <li>HTML / CSS / JS</li><li>CMS Integration</li><li>E-Commerce</li>
+          </ul>
+          <div class="svc-arrow">→</div>
+        </article>
+
+        <article class="service-card glass reveal" tabindex="0">
+          <div class="svc-icon">🤖</div>
+          <h3>AI Chatbot Integration</h3>
+          <p>Deploy intelligent conversational agents that handle customer support, lead qualification, and bookings 24/7 — without extra staff.</p>
+          <ul class="svc-tags">
+            <li>GPT-Powered</li><li>WhatsApp API</li><li>Custom NLP</li>
+          </ul>
+          <div class="svc-arrow">→</div>
+        </article>
+
+        <article class="service-card glass reveal featured" tabindex="0">
+          <div class="svc-badge">Popular</div>
+          <div class="svc-icon">📊</div>
+          <h3>Data Analytics Dashboards</h3>
+          <p>Turn raw numbers into clear, interactive dashboards that show you exactly what's working — and what needs attention.</p>
+          <ul class="svc-tags">
+            <li>Power BI</li><li>Google Looker</li><li>Custom Charts</li>
+          </ul>
+          <div class="svc-arrow">→</div>
+        </article>
+
+        <article class="service-card glass reveal" tabindex="0">
+          <div class="svc-icon">📱</div>
+          <h3>Social Media Marketing</h3>
+          <p>Strategic content, targeted ad campaigns, and brand storytelling that turns followers into loyal customers.</p>
+          <ul class="svc-tags">
+            <li>Content Strategy</li><li>Meta Ads</li><li>Analytics</li>
+          </ul>
+          <div class="svc-arrow">→</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       PORTFOLIO SECTION
+  ================================ -->
+  <section class="section portfolio" id="portfolio" aria-label="Our portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Our Work</div>
+        <h2 class="section-title">Projects We're Proud Of</h2>
+        <p class="section-sub">A selection of real-world solutions we've built for clients across industries.</p>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #6366f1">
+            <div class="port-img-icon">🧴</div>
+          </div>
+          <div class="port-info">
+            <h3>Luxe Perfume Store</h3>
+            <p>A conversion-optimized e-commerce website for a luxury fragrance brand with custom cart and payment integration.</p>
+            <div class="port-tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>Razorpay</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #f59e0b">
+            <div class="port-img-icon">🍽️</div>
+          </div>
+          <div class="port-info">
+            <h3>Spice Garden Restaurant</h3>
+            <p>Full-featured restaurant website with online table reservations, menu management, and Google Reviews integration.</p>
+            <div class="port-tags">
+              <span>HTML/CSS</span><span>Node.js</span><span>Maps API</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #10b981">
+            <div class="port-img-icon">🌱</div>
+          </div>
+          <div class="port-info">
+            <h3>GreenHope NGO Platform</h3>
+            <p>Donation portal and volunteer management system for an environmental NGO — with impact tracking dashboards.</p>
+            <div class="port-tags">
+              <span>React</span><span>Firebase</span><span>Stripe</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #38bdf8">
+            <div class="port-img-icon">🏫</div>
+          </div>
+          <div class="port-info">
+            <h3>BrightPath School Portal</h3>
+            <p>School management system with attendance tracking, grade reporting, and parent-teacher communication tools.</p>
+            <div class="port-tags">
+              <span>Python</span><span>Django</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #a855f7">
+            <div class="port-img-icon">📈</div>
+          </div>
+          <div class="port-info">
+            <h3>SalesVision Dashboard</h3>
+            <p>Real-time sales analytics dashboard with custom KPIs, trend forecasting, and exportable reports for a retail chain.</p>
+            <div class="port-tags">
+              <span>Power BI</span><span>SQL</span><span>Python</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-card glass reveal" tabindex="0">
+          <div class="port-img" style="--clr: #f43f5e">
+            <div class="port-img-icon">💬</div>
+          </div>
+          <div class="port-info">
+            <h3>SupportBot AI System</h3>
+            <p>24/7 AI customer support chatbot for a telecom company — handling 80% of queries without human intervention.</p>
+            <div class="port-tags">
+              <span>OpenAI API</span><span>WhatsApp</span><span>Node.js</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       PROCESS SECTION
+  ================================ -->
+  <section class="section process" id="process" aria-label="Our process">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">How We Work</div>
+        <h2 class="section-title">From Idea to Launch in 4 Clear Steps</h2>
+      </div>
+
+      <div class="process-track">
+        <div class="process-line" aria-hidden="true"></div>
+
+        <div class="process-step reveal">
+          <div class="step-bubble">01</div>
+          <div class="step-card glass">
+            <h3>Discovery Call</h3>
+            <p>We listen first. A 30-minute consultation to understand your goals, audience, and budget — no sales pressure.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-bubble">02</div>
+          <div class="step-card glass">
+            <h3>Strategy & Planning</h3>
+            <p>We map out the project scope, wireframe the layout, and deliver a detailed proposal before any work begins.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-bubble">03</div>
+          <div class="step-card glass">
+            <h3>Design & Development</h3>
+            <p>Our team builds your project with weekly progress updates and a staging link so you always know what's happening.</p>
+          </div>
+        </div>
+
+        <div class="process-step reveal">
+          <div class="step-bubble">04</div>
+          <div class="step-card glass">
+            <h3>Launch & Support</h3>
+            <p>We deploy, test across devices, and hand over full ownership — plus 3 months of free post-launch support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       STATISTICS SECTION
+  ================================ -->
+  <section class="section stats" id="stats" aria-label="Our statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-num" data-target="50">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num" data-target="20">0</div>
+          <div class="stat-plus">+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num" data-target="95">0</div>
+          <div class="stat-plus">%</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-num" data-target="24">0</div>
+          <div class="stat-slash">/7</div>
+          <div class="stat-label">Support Available</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       TESTIMONIALS SECTION
+  ================================ -->
+  <section class="section testimonials" id="testimonials" aria-label="Client testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Client Voices</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testi-card glass reveal">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "Ali Digital built our restaurant website from scratch. Within 3 months, online reservations went up by 60%.
+            The team was responsive, professional, and genuinely cared about our results."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="--av: #f59e0b">RK</div>
+            <div>
+              <strong>Raj Kumar</strong>
+              <span>Owner, Spice Garden Restaurant, Chennai</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi-card glass reveal featured-testi">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "The AI chatbot they built handles 80% of our customer queries without any staff involvement.
+            It paid for itself within the first month. Absolutely recommend Ali Digital to any growing business."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="--av: #38bdf8">PS</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>CEO, TechFlow Telecom Solutions</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testi-card glass reveal">
+          <div class="testi-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote>
+            "We needed a donation portal for our NGO within a tight deadline and budget.
+            Ali Digital delivered ahead of schedule and even trained our staff on managing the backend. Exceptional team."
+          </blockquote>
+          <div class="testi-author">
+            <div class="testi-avatar" style="--av: #10b981">AM</div>
+            <div>
+              <strong>Amina Malik</strong>
+              <span>Director, GreenHope Foundation</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       CONTACT SECTION
+  ================================ -->
+  <section class="section contact" id="contact" aria-label="Contact us">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="section-eyebrow">Get In Touch</div>
+          <h2 class="section-title">Ready to Start Your Project?</h2>
+          <p class="body-text">Tell us about your business and what you want to build. We'll get back to you within 24 hours with a free consultation.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:muhammadh3185@gmail.com">muhammadh3185@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+919442218052">+91 94422 18052</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Location</strong>
+                <span>Chennai, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form glass" id="contactForm" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+                <span class="field-error" id="nameError" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="field-error" id="emailError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service…</option>
+                <option value="web">Website Development</option>
+                <option value="ai">AI Chatbot Integration</option>
+                <option value="analytics">Data Analytics Dashboard</option>
+                <option value="social">Social Media Marketing</option>
+                <option value="other">Other / Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your project, budget, and timeline…" required></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              Send Message →
+            </button>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==============================
+       FOOTER
+  ================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo" aria-label="Ali Digital Solutions home">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">Ali <em>Digital</em></span>
+          </a>
+          <p>Transforming businesses through smart digital solutions — websites, AI, analytics, and marketing.</p>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="LinkedIn" class="social-btn">in</a>
+            <a href="#" aria-label="Twitter / X" class="social-btn">𝕏</a>
+            <a href="#" aria-label="Instagram" class="social-btn">IG</a>
+            <a href="#" aria-label="WhatsApp" class="social-btn">WA</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Website Development</a></li>
+            <li><a href="#services">AI Chatbot Solutions</a></li>
+            <li><a href="#services">Analytics Dashboards</a></li>
+            <li><a href="#services">Social Media Marketing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:muhammadh3185@gmail.com">muhammadh3185@gmail.com</a></li>
+            <li><a href="tel:+919442218052">+91 94422 18052</a></li>
+            <li>Chennai, Tamil Nadu, India</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Ali Digital Solutions. All rights reserved.</p>
+        <p class="footer-credit">Built with ♥ — Pure HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
